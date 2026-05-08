@@ -24,6 +24,7 @@ export const Hw41 = () => {
   //* 4
   let str: string | unknown;
   str = some;
+  console.log(str);
 
   //* 5
   let person: [string, number] = ["Max", 21];
@@ -39,12 +40,14 @@ export const Hw41 = () => {
   //* 7
   let numOrStr: number | string;
   numOrStr = 1;
+  console.log(numOrStr);
 
   //* 8
   let status: "enable" | "disable";
 
   status = "enable";
   status = "disable";
+  console.log(status);
 
   //* 9
   function showMessage(message: string): void {
