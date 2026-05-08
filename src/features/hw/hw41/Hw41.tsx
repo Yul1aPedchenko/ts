@@ -15,6 +15,7 @@ export const Hw41 = () => {
   let anything: any = -20;
   anything = "Text";
   anything = {};
+  console.log(anything);
 
   //*3
   let some: unknown;
